@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM ATELIER</title>
+    <link rel="icon" type="image/x-icon" href="logo.png">
+
+    
+</head>
+<style>
+    nav{
+    display: flex;
+    font-size: larger;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size:16px;
+    padding-top: 15px;
+    padding-bottom: 25px;
+    border-bottom: #737373 1px solid;
+    position: sticky;
+    
+}
+#n1{
+    width:600px;
+
+}
+#n3{
+    padding-left: 470px;
+}
+#n2{
+    font-size: 24px;
+    font-style: italic;
+    padding-left: 70px;
+}
+a{
+    padding: 17px;
+    color: #737373;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: 300;
+    font-size: 13px;
+    
+    
+}
+a:hover{
+    color: black;
+}
+</style>
+<body>
+    <nav>
+        <div id="n1">
+            <a href="hello.html#h1" >HOME</a>
+            <a href="hello.html#abt" >ABOUT</a>
+            <a href="hello.html#portfolio" >PROJECTS</a>
+            <a href="hello.html#sup" >SERVICES</a>
+        </div>
+
+        <div id="n2">SM ATELIER</div>
+
+        <div id="n3">
+            <a href="hello.html#des" >CONTACT</a>
+            <a href="book.html" >BOOK CALL</a>
+        </div>
+    </nav>
+
+    <div>
+        <h1 style="text-align: center; font-family: sans-serif; font-size: 40px; padding-top: 100px;">Book a Call with SM Atelier</h1>
+        <p style="text-align: center; font-family: sans-serif; font-size: 18px; padding-top: 20px; padding-bottom: 50px;">We would love to hear from you! Please fill out the form below to schedule a call with our team.</p>
+        
+        <form style="display: flex; flex-direction: column; align-items: center; gap: 15px;" id="myForm">
+            <input type="text" placeholder="Your Name" style="width: 300px; padding: 10px; font-size: 16px;">
+            <input type="email" placeholder="Your Email" style="width: 300px; padding: 10px; font-size: 16px;">
+            <input type="tel" placeholder="Your Phone Number" style="width: 300px; padding: 10px; font-size: 16px;">
+            <textarea placeholder="Preferred Date and Time" style="width: 300px; padding: 10px; font-size: 16px;"></textarea>
+            <button type="submit" style="padding: 10px 20px; font-size: 16px; background-color: black; color: white; border: none; cursor: pointer;">Submit</button>
+        </form>
+    </div>
+    <script>
+  document.getElementById("myForm").addEventListener("submit", function(event) {
+    alert("Thank you for choosing to book a call with SM Atelier! We look forward to connecting with you soon.");
+  });
+</script>
+    
+</body>
+</html>
